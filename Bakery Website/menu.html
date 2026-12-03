@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!--
+Created: October 20, 2026
+Updated: October 21, 2026
+-->
+<html lang="en">
+    <head>
+        <title>Bakery Menu</title>
+        <meta name="author" content="Yousif Al Yonani"/>
+        <meta charset="UTF-8"/>
+        <meta name="description" content="Yousif Al Yonani Software Developer Boise Idaho"/>
+        <meta name="keywords" content="C# server-side HTML5 CSS3 client-side"/>
+        <meta name="author" content="Yousif Al Yonani"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" type="text/css" href="CSS/style.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="js/storage.js" defer></script>
+        <script src="js/cart.js" defer></script>
+    </head>
+    <body>
+      <header>
+        <h1>Bakery Website</h1>
+        <h2>Welcome to Our Bakery!</h2>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="payment.html">View Cart / Checkout</a></li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+      </header>
+      <main>
+        <h2>Order Here</h2>
+        <div id="menu" class="product-grid"></div>
+        <section class="order-section" aria-labelledby="summaryHeading">
+            <h2 id="summaryHeading">Order Summary</h2>
+            <ul id="list"></ul>
+            <p id="summaryCount">0 items selected</p>
+            <p id="summaryTotal">Loading total...</p>
+            <button id="submitOrder" type="button" disabled>Continue to Checkout</button>
+            <p class="order-note">Save each item's quantity with Add or Update before continuing.
+              Checkout is a preview only; no order or payment is submitted.</p>
+          <p id="message" role="status">Loading menu and saved selections...</p>
+        </section>
+      </main>
+    </body>
+</html>
